@@ -12,6 +12,10 @@ All notable changes to this project are documented here. The format follows
   --only-binary=:all:`, instead of a bare `pip install uv==0.13.7`: a version pin is
   not a lockfile (constitution S1, #113).
 
+### Fixed
+
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+
 ## [0.11.0] - 2026-11-24
 
 ### Changed
