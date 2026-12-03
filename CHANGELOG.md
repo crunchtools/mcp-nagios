@@ -6,7 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The cosign key that signs releases comes from this repo's `cosign-signing` environment, which only the default branch and `v*.*.*` tags may use, instead of an org secret (a2198).
+
 ### Fixed
+
+- `[tool.sdlc] version-files` lists every other copy of the version (Containerfile, server.json, `__init__.py`), so the release commit moves them all; the release was refused with the Containerfile unlisted (a2198).
 - The image installs uv from `container/build-requirements.txt`, sha256-locked for the
   Linux x86_64 and aarch64 wheels and installed with `--no-deps --require-hashes
   --only-binary=:all:`, instead of a bare `pip install uv==0.13.7`: a version pin is
