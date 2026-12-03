@@ -100,6 +100,7 @@ stacks = ["python", "container"]  # gate the Containerfile on every pull request
 # Written by crunchtools/sdlc's scripts/convert_repo.py: moved from the workflows.
 publish = "pypi"
 repo-kinds = ["mcp-server"]
+version-files = ["Containerfile", "server.json", "src/mcp_nagios_crunchtools/__init__.py"]  # every other copy of the version; the release commit moves them
 
 [tool.sdlc.image]
 # Written by crunchtools/sdlc's scripts/convert_repo.py: moved from the workflows.
